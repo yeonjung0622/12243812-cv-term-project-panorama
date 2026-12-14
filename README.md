@@ -12,9 +12,10 @@
 ## 2. 실행 환경
 
 - 운영체제: Windows
-- Python 3.12 (기존 실행 기록 기준)
+- Python: 3.12
 - NumPy: 2.4.1
-- OpenCV (`cv2.__version__`): 5.1.0
+- OpenCV 모듈 버전: 5.1.0
+- opencv-python 패키지 버전: 5.1.0.95
 
 프로젝트 최상위 폴더에서 다음 명령어를 실행한다.
 
