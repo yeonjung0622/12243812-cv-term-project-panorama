@@ -23,7 +23,8 @@
 py -m pip install -r requirements.txt
 ```
 
-저장소의 `requirements.txt`에는 `numpy==2.4.1`, `opencv-python==5.1.0`이 기재되어 있다. 위 OpenCV 버전은 실제 실행 시 확인한 모듈 버전이다. 배포 패키지 버전 표기가 다를 수 있으므로 설치 오류가 발생하면 원래 실행 환경에서 `py -m pip show numpy opencv-python`을 확인한다.
+저장소의 requirements.txt에는 numpy==2.4.1, opencv-python==5.1.0.95를 명시하였다. 
+실제 실행 환경의 OpenCV 모듈 버전은 5.1.0이며, 배포 패키지 버전은 5.1.0.95이다.
 
 ## 3. 촬영 데이터
 
