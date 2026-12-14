@@ -1,0 +1,3 @@
+reference,reference_index,num_frames,canvas_height,canvas_width,canvas_area,valid_pixels,first_frame_stretch,last_frame_stretch,max_stretch,all_stretches,runtime,status
+first,0,3,3891,7882,30668862,,1.0,15.82014193677481,15.82014193677481,"[1.0, 1.532150812462776, 15.82014193677481]",,Canvas is too large
+middle,1,3,1135,3189,3619515,2773061,1.5062277204081673,1.640149604797403,1.640149604797403,"[1.5062277204081673, 1.0, 1.640149604797403]",2.6276364999994257,success

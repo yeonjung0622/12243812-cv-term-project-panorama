@@ -1,0 +1,11 @@
+condition,detector,keypoints1,keypoints2,matches,correct_matches,precision,ground_truth
+adjacent_0-1,harris,1737,1714,158,145,0.9177215189873418,estimated
+adjacent_0-1,sift,1760,1760,202,162,0.801980198019802,estimated
+adjacent_1-2,harris,1714,1685,133,116,0.8721804511278195,estimated
+adjacent_1-2,sift,1760,1569,159,115,0.7232704402515723,estimated
+downscale_1.5,harris,1737,1724,23,11,0.4782608695652174,known
+downscale_1.5,sift,1760,1127,77,34,0.44155844155844154,known
+downscale_2,harris,1737,1063,14,0,0.0,known
+downscale_2,sift,1760,620,282,232,0.8226950354609929,known
+downscale_3,harris,1737,472,11,0,0.0,known
+downscale_3,sift,1760,271,59,2,0.03389830508474576,known

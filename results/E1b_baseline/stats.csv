@@ -1,0 +1,7 @@
+version,condition,scale_window,gaussian_weight,clipping,keypoints1,keypoints2,matches,correct_matches,precision
+baseline,downscale_1.5,False,False,False,1760,1127,77,34,0.44155844155844154
+baseline,downscale_2,False,False,False,1760,620,282,232,0.8226950354609929
+baseline,downscale_3,False,False,False,1760,271,59,2,0.03389830508474576
+baseline,rotate_15,False,False,False,1760,1777,415,383,0.9228915662650602
+baseline,rotate_30,False,False,False,1760,1768,901,866,0.9611542730299667
+baseline,rotate_90,False,False,False,1760,1727,1044,1027,0.9837164750957854

@@ -1,0 +1,82 @@
+[
+    {
+        "pair": "0-1",
+        "width": "0",
+        "overlap_pixels": 534534,
+        "valid_pixels": 1772146,
+        "seam_jump": 7.244907407407409,
+        "runtime": 0.09864670000024489
+    },
+    {
+        "pair": "0-1",
+        "width": "10",
+        "overlap_pixels": 534534,
+        "valid_pixels": 1772146,
+        "seam_jump": 4.098148148148149,
+        "runtime": 0.10105630000180099
+    },
+    {
+        "pair": "0-1",
+        "width": "50",
+        "overlap_pixels": 534534,
+        "valid_pixels": 1772146,
+        "seam_jump": 4.017592592592593,
+        "runtime": 0.09739730000001146
+    },
+    {
+        "pair": "0-1",
+        "width": "200",
+        "overlap_pixels": 534534,
+        "valid_pixels": 1772146,
+        "seam_jump": 4.017129629629629,
+        "runtime": 0.09894499999791151
+    },
+    {
+        "pair": "0-1",
+        "width": "whole",
+        "overlap_pixels": 534534,
+        "valid_pixels": 1772146,
+        "seam_jump": 4.017129629629629,
+        "runtime": 0.09963760000027833
+    },
+    {
+        "pair": "1-2",
+        "width": "0",
+        "overlap_pixels": 504435,
+        "valid_pixels": 1902480,
+        "seam_jump": 10.923148148148147,
+        "runtime": 0.10124359999826993
+    },
+    {
+        "pair": "1-2",
+        "width": "10",
+        "overlap_pixels": 504435,
+        "valid_pixels": 1902480,
+        "seam_jump": 4.1625,
+        "runtime": 0.10763310000038473
+    },
+    {
+        "pair": "1-2",
+        "width": "50",
+        "overlap_pixels": 504435,
+        "valid_pixels": 1902480,
+        "seam_jump": 3.9629629629629624,
+        "runtime": 0.10169169999790029
+    },
+    {
+        "pair": "1-2",
+        "width": "200",
+        "overlap_pixels": 504435,
+        "valid_pixels": 1902480,
+        "seam_jump": 3.956018518518518,
+        "runtime": 0.11656139999831794
+    },
+    {
+        "pair": "1-2",
+        "width": "whole",
+        "overlap_pixels": 504435,
+        "valid_pixels": 1902480,
+        "seam_jump": 3.956018518518518,
+        "runtime": 0.10073170000032405
+    }
+]

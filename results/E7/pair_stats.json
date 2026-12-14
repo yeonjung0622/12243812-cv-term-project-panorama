@@ -1,0 +1,762 @@
+[
+    {
+        "interval": 5,
+        "pair": "0-5",
+        "matches": 754,
+        "inliers": 715,
+        "inlier_ratio": 0.9482758620689655,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "5-10",
+        "matches": 927,
+        "inliers": 898,
+        "inlier_ratio": 0.9687162891046386,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "10-15",
+        "matches": 908,
+        "inliers": 881,
+        "inlier_ratio": 0.9702643171806168,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "15-20",
+        "matches": 970,
+        "inliers": 944,
+        "inlier_ratio": 0.9731958762886598,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "20-25",
+        "matches": 975,
+        "inliers": 948,
+        "inlier_ratio": 0.9723076923076923,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "25-30",
+        "matches": 726,
+        "inliers": 696,
+        "inlier_ratio": 0.9586776859504132,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "30-35",
+        "matches": 908,
+        "inliers": 877,
+        "inlier_ratio": 0.9658590308370044,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "35-40",
+        "matches": 957,
+        "inliers": 924,
+        "inlier_ratio": 0.9655172413793104,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "40-45",
+        "matches": 936,
+        "inliers": 919,
+        "inlier_ratio": 0.9818376068376068,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "45-50",
+        "matches": 946,
+        "inliers": 915,
+        "inlier_ratio": 0.96723044397463,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "50-55",
+        "matches": 997,
+        "inliers": 972,
+        "inlier_ratio": 0.9749247743229689,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "55-60",
+        "matches": 747,
+        "inliers": 723,
+        "inlier_ratio": 0.9678714859437751,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "60-65",
+        "matches": 894,
+        "inliers": 874,
+        "inlier_ratio": 0.9776286353467561,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "65-70",
+        "matches": 958,
+        "inliers": 939,
+        "inlier_ratio": 0.9801670146137788,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "70-75",
+        "matches": 1027,
+        "inliers": 1000,
+        "inlier_ratio": 0.9737098344693281,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "75-80",
+        "matches": 919,
+        "inliers": 901,
+        "inlier_ratio": 0.9804134929270947,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "80-85",
+        "matches": 894,
+        "inliers": 870,
+        "inlier_ratio": 0.9731543624161074,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "85-90",
+        "matches": 752,
+        "inliers": 729,
+        "inlier_ratio": 0.9694148936170213,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "90-95",
+        "matches": 963,
+        "inliers": 929,
+        "inlier_ratio": 0.9646936656282451,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "95-100",
+        "matches": 925,
+        "inliers": 904,
+        "inlier_ratio": 0.9772972972972973,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "100-105",
+        "matches": 934,
+        "inliers": 919,
+        "inlier_ratio": 0.9839400428265525,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "105-110",
+        "matches": 989,
+        "inliers": 966,
+        "inlier_ratio": 0.9767441860465116,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "110-115",
+        "matches": 951,
+        "inliers": 937,
+        "inlier_ratio": 0.9852786540483701,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "115-120",
+        "matches": 762,
+        "inliers": 733,
+        "inlier_ratio": 0.9619422572178478,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "120-125",
+        "matches": 895,
+        "inliers": 874,
+        "inlier_ratio": 0.976536312849162,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "125-130",
+        "matches": 951,
+        "inliers": 935,
+        "inlier_ratio": 0.9831756046267087,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "130-135",
+        "matches": 954,
+        "inliers": 931,
+        "inlier_ratio": 0.9758909853249476,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "135-140",
+        "matches": 982,
+        "inliers": 961,
+        "inlier_ratio": 0.9786150712830958,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "140-145",
+        "matches": 977,
+        "inliers": 965,
+        "inlier_ratio": 0.9877175025588536,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "145-150",
+        "matches": 785,
+        "inliers": 765,
+        "inlier_ratio": 0.9745222929936306,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "150-155",
+        "matches": 921,
+        "inliers": 910,
+        "inlier_ratio": 0.988056460369164,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "155-160",
+        "matches": 954,
+        "inliers": 939,
+        "inlier_ratio": 0.9842767295597484,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "160-165",
+        "matches": 896,
+        "inliers": 878,
+        "inlier_ratio": 0.9799107142857143,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "165-170",
+        "matches": 935,
+        "inliers": 920,
+        "inlier_ratio": 0.983957219251337,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "170-175",
+        "matches": 852,
+        "inliers": 836,
+        "inlier_ratio": 0.9812206572769953,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "175-180",
+        "matches": 670,
+        "inliers": 656,
+        "inlier_ratio": 0.9791044776119403,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "180-185",
+        "matches": 864,
+        "inliers": 840,
+        "inlier_ratio": 0.9722222222222222,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "185-190",
+        "matches": 806,
+        "inliers": 796,
+        "inlier_ratio": 0.9875930521091811,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "190-195",
+        "matches": 745,
+        "inliers": 730,
+        "inlier_ratio": 0.9798657718120806,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "195-200",
+        "matches": 749,
+        "inliers": 733,
+        "inlier_ratio": 0.9786381842456608,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "200-205",
+        "matches": 729,
+        "inliers": 716,
+        "inlier_ratio": 0.9821673525377229,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "205-210",
+        "matches": 600,
+        "inliers": 584,
+        "inlier_ratio": 0.9733333333333334,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "210-215",
+        "matches": 714,
+        "inliers": 696,
+        "inlier_ratio": 0.9747899159663865,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "215-220",
+        "matches": 729,
+        "inliers": 705,
+        "inlier_ratio": 0.9670781893004116,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "220-225",
+        "matches": 740,
+        "inliers": 720,
+        "inlier_ratio": 0.972972972972973,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "225-230",
+        "matches": 726,
+        "inliers": 706,
+        "inlier_ratio": 0.9724517906336089,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "230-235",
+        "matches": 704,
+        "inliers": 676,
+        "inlier_ratio": 0.9602272727272727,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "235-240",
+        "matches": 574,
+        "inliers": 534,
+        "inlier_ratio": 0.9303135888501742,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "240-245",
+        "matches": 690,
+        "inliers": 661,
+        "inlier_ratio": 0.9579710144927536,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "245-250",
+        "matches": 675,
+        "inliers": 650,
+        "inlier_ratio": 0.9629629629629629,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "250-255",
+        "matches": 673,
+        "inliers": 637,
+        "inlier_ratio": 0.9465081723625557,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "255-260",
+        "matches": 697,
+        "inliers": 665,
+        "inlier_ratio": 0.9540889526542324,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "260-265",
+        "matches": 689,
+        "inliers": 636,
+        "inlier_ratio": 0.9230769230769231,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "265-270",
+        "matches": 604,
+        "inliers": 549,
+        "inlier_ratio": 0.9089403973509934,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "270-275",
+        "matches": 689,
+        "inliers": 633,
+        "inlier_ratio": 0.918722786647315,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "275-280",
+        "matches": 709,
+        "inliers": 660,
+        "inlier_ratio": 0.9308885754583921,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "280-285",
+        "matches": 705,
+        "inliers": 653,
+        "inlier_ratio": 0.926241134751773,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "285-290",
+        "matches": 666,
+        "inliers": 624,
+        "inlier_ratio": 0.9369369369369369,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "290-295",
+        "matches": 640,
+        "inliers": 596,
+        "inlier_ratio": 0.93125,
+        "status": "success"
+    },
+    {
+        "interval": 5,
+        "pair": "295-300",
+        "matches": 593,
+        "inliers": 532,
+        "inlier_ratio": 0.897133220910624,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "0-15",
+        "matches": 541,
+        "inliers": 506,
+        "inlier_ratio": 0.9353049907578558,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "15-30",
+        "matches": 654,
+        "inliers": 617,
+        "inlier_ratio": 0.9434250764525994,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "30-45",
+        "matches": 635,
+        "inliers": 604,
+        "inlier_ratio": 0.9511811023622048,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "45-60",
+        "matches": 724,
+        "inliers": 689,
+        "inlier_ratio": 0.9516574585635359,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "60-75",
+        "matches": 750,
+        "inliers": 717,
+        "inlier_ratio": 0.956,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "75-90",
+        "matches": 606,
+        "inliers": 578,
+        "inlier_ratio": 0.9537953795379538,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "90-105",
+        "matches": 676,
+        "inliers": 640,
+        "inlier_ratio": 0.9467455621301775,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "105-120",
+        "matches": 666,
+        "inliers": 634,
+        "inlier_ratio": 0.9519519519519519,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "120-135",
+        "matches": 699,
+        "inliers": 672,
+        "inlier_ratio": 0.9613733905579399,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "135-150",
+        "matches": 665,
+        "inliers": 642,
+        "inlier_ratio": 0.9654135338345865,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "150-165",
+        "matches": 725,
+        "inliers": 706,
+        "inlier_ratio": 0.9737931034482759,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "165-180",
+        "matches": 556,
+        "inliers": 518,
+        "inlier_ratio": 0.9316546762589928,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "180-195",
+        "matches": 597,
+        "inliers": 561,
+        "inlier_ratio": 0.9396984924623115,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "195-210",
+        "matches": 500,
+        "inliers": 475,
+        "inlier_ratio": 0.95,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "210-225",
+        "matches": 561,
+        "inliers": 541,
+        "inlier_ratio": 0.964349376114082,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "225-240",
+        "matches": 522,
+        "inliers": 484,
+        "inlier_ratio": 0.9272030651340997,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "240-255",
+        "matches": 533,
+        "inliers": 505,
+        "inlier_ratio": 0.9474671669793621,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "255-270",
+        "matches": 543,
+        "inliers": 502,
+        "inlier_ratio": 0.9244935543278084,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "270-285",
+        "matches": 514,
+        "inliers": 464,
+        "inlier_ratio": 0.9027237354085603,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "pair": "285-300",
+        "matches": 527,
+        "inliers": 461,
+        "inlier_ratio": 0.8747628083491461,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "0-30",
+        "matches": 502,
+        "inliers": 466,
+        "inlier_ratio": 0.9282868525896414,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "30-60",
+        "matches": 547,
+        "inliers": 501,
+        "inlier_ratio": 0.9159049360146252,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "60-90",
+        "matches": 509,
+        "inliers": 476,
+        "inlier_ratio": 0.9351669941060904,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "90-120",
+        "matches": 481,
+        "inliers": 443,
+        "inlier_ratio": 0.920997920997921,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "120-150",
+        "matches": 483,
+        "inliers": 450,
+        "inlier_ratio": 0.9316770186335404,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "150-180",
+        "matches": 470,
+        "inliers": 432,
+        "inlier_ratio": 0.9191489361702128,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "180-210",
+        "matches": 375,
+        "inliers": 344,
+        "inlier_ratio": 0.9173333333333333,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "210-240",
+        "matches": 438,
+        "inliers": 407,
+        "inlier_ratio": 0.9292237442922374,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "240-270",
+        "matches": 449,
+        "inliers": 409,
+        "inlier_ratio": 0.910913140311804,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "pair": "270-300",
+        "matches": 417,
+        "inliers": 351,
+        "inlier_ratio": 0.841726618705036,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "pair": "0-60",
+        "matches": 340,
+        "inliers": 300,
+        "inlier_ratio": 0.8823529411764706,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "pair": "60-120",
+        "matches": 306,
+        "inliers": 256,
+        "inlier_ratio": 0.8366013071895425,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "pair": "120-180",
+        "matches": 319,
+        "inliers": 284,
+        "inlier_ratio": 0.890282131661442,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "pair": "180-240",
+        "matches": 282,
+        "inliers": 254,
+        "inlier_ratio": 0.900709219858156,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "pair": "240-300",
+        "matches": 297,
+        "inliers": 253,
+        "inlier_ratio": 0.8518518518518519,
+        "status": "success"
+    }
+]

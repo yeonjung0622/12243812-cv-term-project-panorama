@@ -1,0 +1,102 @@
+[
+    {
+        "condition": "adjacent_0-1",
+        "detector": "harris",
+        "keypoints1": 1737,
+        "keypoints2": 1714,
+        "matches": 158,
+        "correct_matches": 145,
+        "precision": 0.9177215189873418,
+        "ground_truth": "estimated"
+    },
+    {
+        "condition": "adjacent_0-1",
+        "detector": "sift",
+        "keypoints1": 1760,
+        "keypoints2": 1760,
+        "matches": 202,
+        "correct_matches": 162,
+        "precision": 0.801980198019802,
+        "ground_truth": "estimated"
+    },
+    {
+        "condition": "adjacent_1-2",
+        "detector": "harris",
+        "keypoints1": 1714,
+        "keypoints2": 1685,
+        "matches": 133,
+        "correct_matches": 116,
+        "precision": 0.8721804511278195,
+        "ground_truth": "estimated"
+    },
+    {
+        "condition": "adjacent_1-2",
+        "detector": "sift",
+        "keypoints1": 1760,
+        "keypoints2": 1569,
+        "matches": 159,
+        "correct_matches": 115,
+        "precision": 0.7232704402515723,
+        "ground_truth": "estimated"
+    },
+    {
+        "condition": "downscale_1.5",
+        "detector": "harris",
+        "keypoints1": 1737,
+        "keypoints2": 1724,
+        "matches": 23,
+        "correct_matches": 11,
+        "precision": 0.4782608695652174,
+        "ground_truth": "known"
+    },
+    {
+        "condition": "downscale_1.5",
+        "detector": "sift",
+        "keypoints1": 1760,
+        "keypoints2": 1127,
+        "matches": 77,
+        "correct_matches": 34,
+        "precision": 0.44155844155844154,
+        "ground_truth": "known"
+    },
+    {
+        "condition": "downscale_2",
+        "detector": "harris",
+        "keypoints1": 1737,
+        "keypoints2": 1063,
+        "matches": 14,
+        "correct_matches": 0,
+        "precision": 0.0,
+        "ground_truth": "known"
+    },
+    {
+        "condition": "downscale_2",
+        "detector": "sift",
+        "keypoints1": 1760,
+        "keypoints2": 620,
+        "matches": 282,
+        "correct_matches": 232,
+        "precision": 0.8226950354609929,
+        "ground_truth": "known"
+    },
+    {
+        "condition": "downscale_3",
+        "detector": "harris",
+        "keypoints1": 1737,
+        "keypoints2": 472,
+        "matches": 11,
+        "correct_matches": 0,
+        "precision": 0.0,
+        "ground_truth": "known"
+    },
+    {
+        "condition": "downscale_3",
+        "detector": "sift",
+        "keypoints1": 1760,
+        "keypoints2": 271,
+        "matches": 59,
+        "correct_matches": 2,
+        "precision": 0.03389830508474576,
+        "ground_truth": "known"
+    }
+]

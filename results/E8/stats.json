@@ -1,0 +1,40 @@
+[
+    {
+        "reference": "first",
+        "reference_index": 0,
+        "num_frames": 3,
+        "canvas_height": 3891,
+        "canvas_width": 7882,
+        "canvas_area": 30668862,
+        "valid_pixels": null,
+        "first_frame_stretch": 1.0,
+        "last_frame_stretch": 15.82014193677481,
+        "max_stretch": 15.82014193677481,
+        "all_stretches": [
+            1.0,
+            1.532150812462776,
+            15.82014193677481
+        ],
+        "runtime": null,
+        "status": "Canvas is too large"
+    },
+    {
+        "reference": "middle",
+        "reference_index": 1,
+        "num_frames": 3,
+        "canvas_height": 1135,
+        "canvas_width": 3189,
+        "canvas_area": 3619515,
+        "valid_pixels": 2773061,
+        "first_frame_stretch": 1.5062277204081673,
+        "last_frame_stretch": 1.640149604797403,
+        "max_stretch": 1.640149604797403,
+        "all_stretches": [
+            1.5062277204081673,
+            1.0,
+            1.640149604797403
+        ],
+        "runtime": 2.6276364999994257,
+        "status": "success"
+    }
+]

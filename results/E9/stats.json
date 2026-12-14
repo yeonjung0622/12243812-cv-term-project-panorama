@@ -1,0 +1,32 @@
+[
+    {
+        "dataset": "set1",
+        "pair": "0-1",
+        "matches": 202,
+        "inliers": 167,
+        "outliers": 35,
+        "inlier_ratio": 0.8267326732673267,
+        "mean_inlier_error": 0.7911229262119962,
+        "status": "success"
+    },
+    {
+        "dataset": "set1",
+        "pair": "1-2",
+        "matches": 159,
+        "inliers": 123,
+        "outliers": 36,
+        "inlier_ratio": 0.7735849056603774,
+        "mean_inlier_error": 1.0945497603736123,
+        "status": "success"
+    },
+    {
+        "dataset": "set2",
+        "pair": "0-1",
+        "matches": 184,
+        "inliers": 81,
+        "outliers": 103,
+        "inlier_ratio": 0.44021739130434784,
+        "mean_inlier_error": 0.7961344656744581,
+        "status": "success"
+    }
+]

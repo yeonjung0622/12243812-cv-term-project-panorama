@@ -1,0 +1,90 @@
+[
+    {
+        "interval": 5,
+        "first_frame": 0,
+        "last_frame": 300,
+        "num_frames": 61,
+        "num_pairs": 60,
+        "failed_pairs": 0,
+        "mean_inliers": 793.5833333333334,
+        "min_inliers": 532,
+        "mean_inlier_ratio": 0.9656403565826497,
+        "accumulated_error": 3.187193397697645,
+        "max_error": 6.437825938496122,
+        "point_errors": [
+            1.8377003815248152,
+            6.437825938496122,
+            1.2216484819168691,
+            0.7418178674968643,
+            5.696974319053555
+        ],
+        "runtime": 27.60027099999934,
+        "status": "success"
+    },
+    {
+        "interval": 15,
+        "first_frame": 0,
+        "last_frame": 300,
+        "num_frames": 21,
+        "num_pairs": 20,
+        "failed_pairs": 0,
+        "mean_inliers": 575.8,
+        "min_inliers": 461,
+        "mean_inlier_ratio": 0.9426497212315722,
+        "accumulated_error": 3.290062229228387,
+        "max_error": 6.057121960011527,
+        "point_errors": [
+            3.697590038238909,
+            6.057121960011527,
+            0.46201036623060227,
+            0.8010941189031138,
+            5.432494662757782
+        ],
+        "runtime": 9.678574099998514,
+        "status": "success"
+    },
+    {
+        "interval": 30,
+        "first_frame": 0,
+        "last_frame": 300,
+        "num_frames": 11,
+        "num_pairs": 10,
+        "failed_pairs": 0,
+        "mean_inliers": 427.9,
+        "min_inliers": 344,
+        "mean_inlier_ratio": 0.9150379495154441,
+        "accumulated_error": 2.990047634297865,
+        "max_error": 5.934600082700628,
+        "point_errors": [
+            2.87133918347436,
+            5.934600082700628,
+            0.5554388995498964,
+            0.27928384800878275,
+            5.309576157755658
+        ],
+        "runtime": 4.469781699997839,
+        "status": "success"
+    },
+    {
+        "interval": 60,
+        "first_frame": 0,
+        "last_frame": 300,
+        "num_frames": 6,
+        "num_pairs": 5,
+        "failed_pairs": 0,
+        "mean_inliers": 269.4,
+        "min_inliers": 253,
+        "mean_inlier_ratio": 0.8723594903474925,
+        "accumulated_error": 3.211269431169293,
+        "max_error": 6.416701152443927,
+        "point_errors": [
+            2.1932358117919484,
+            6.416701152443927,
+            1.0327466333330448,
+            0.6521339217537524,
+            5.761529636523794
+        ],
+        "runtime": 2.330669699997088,
+        "status": "success"
+    }
+]

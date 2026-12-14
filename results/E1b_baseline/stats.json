@@ -1,0 +1,74 @@
+[
+    {
+        "version": "baseline",
+        "condition": "downscale_1.5",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 1127,
+        "matches": 77,
+        "correct_matches": 34,
+        "precision": 0.44155844155844154
+    },
+    {
+        "version": "baseline",
+        "condition": "downscale_2",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 620,
+        "matches": 282,
+        "correct_matches": 232,
+        "precision": 0.8226950354609929
+    },
+    {
+        "version": "baseline",
+        "condition": "downscale_3",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 271,
+        "matches": 59,
+        "correct_matches": 2,
+        "precision": 0.03389830508474576
+    },
+    {
+        "version": "baseline",
+        "condition": "rotate_15",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 1777,
+        "matches": 415,
+        "correct_matches": 383,
+        "precision": 0.9228915662650602
+    },
+    {
+        "version": "baseline",
+        "condition": "rotate_30",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 1768,
+        "matches": 901,
+        "correct_matches": 866,
+        "precision": 0.9611542730299667
+    },
+    {
+        "version": "baseline",
+        "condition": "rotate_90",
+        "scale_window": false,
+        "gaussian_weight": false,
+        "clipping": false,
+        "keypoints1": 1760,
+        "keypoints2": 1727,
+        "matches": 1044,
+        "correct_matches": 1027,
+        "precision": 0.9837164750957854
+    }
+]

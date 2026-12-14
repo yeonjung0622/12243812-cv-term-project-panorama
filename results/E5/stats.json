@@ -1,0 +1,90 @@
+[
+    {
+        "pair": "0-1",
+        "method": "forward_nearest",
+        "canvas_height": 1071,
+        "canvas_width": 2154,
+        "valid_pixels": 1385080,
+        "filled_pixels": 862373,
+        "hole_pixels": 524732,
+        "hole_ratio": 0.37884598723539437,
+        "runtime": 0.15953720000015892
+    },
+    {
+        "pair": "0-1",
+        "method": "forward_bilinear",
+        "canvas_height": 1071,
+        "canvas_width": 2154,
+        "valid_pixels": 1385080,
+        "filled_pixels": 1380614,
+        "hole_pixels": 9551,
+        "hole_ratio": 0.006895630577295174,
+        "runtime": 0.7113124000006792
+    },
+    {
+        "pair": "0-1",
+        "method": "inverse_nearest",
+        "canvas_height": 1071,
+        "canvas_width": 2154,
+        "valid_pixels": 1385080,
+        "filled_pixels": 1385080,
+        "hole_pixels": 0,
+        "hole_ratio": 0.0,
+        "runtime": 0.32406710000032035
+    },
+    {
+        "pair": "0-1",
+        "method": "inverse_bilinear",
+        "canvas_height": 1071,
+        "canvas_width": 2154,
+        "valid_pixels": 1385080,
+        "filled_pixels": 1385080,
+        "hole_pixels": 0,
+        "hole_ratio": 0.0,
+        "runtime": 0.6109721999991962
+    },
+    {
+        "pair": "1-2",
+        "method": "forward_nearest",
+        "canvas_height": 1115,
+        "canvas_width": 2283,
+        "valid_pixels": 1485315,
+        "filled_pixels": 865969,
+        "hole_pixels": 621246,
+        "hole_ratio": 0.418258753193767,
+        "runtime": 0.16853630000059638
+    },
+    {
+        "pair": "1-2",
+        "method": "forward_bilinear",
+        "canvas_height": 1115,
+        "canvas_width": 2283,
+        "valid_pixels": 1485315,
+        "filled_pixels": 1460124,
+        "hole_pixels": 30459,
+        "hole_ratio": 0.02050676119207037,
+        "runtime": 0.7062309000002642
+    },
+    {
+        "pair": "1-2",
+        "method": "inverse_nearest",
+        "canvas_height": 1115,
+        "canvas_width": 2283,
+        "valid_pixels": 1485315,
+        "filled_pixels": 1485315,
+        "hole_pixels": 0,
+        "hole_ratio": 0.0,
+        "runtime": 0.3593670000000202
+    },
+    {
+        "pair": "1-2",
+        "method": "inverse_bilinear",
+        "canvas_height": 1115,
+        "canvas_width": 2283,
+        "valid_pixels": 1485315,
+        "filled_pixels": 1485315,
+        "hole_pixels": 0,
+        "hole_ratio": 0.0,
+        "runtime": 0.6677609999997003
+    }
+]
